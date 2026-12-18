@@ -59,32 +59,6 @@ The dataset contains financial and demographic attributes such as credit history
 | ROC-AUC | 0.8079 | 0.6760 | 0.8027 |
 | Misclassification Cost | 151 | 199 | 179 |
 
-### Logistic Regression
-
-- Accuracy: 78.50%
-- Precision: 82.12%
-- Recall: 88.57%
-- F1-Score: 85.22%
-- ROC-AUC: 80.79%
-- Cost: 151
-
-### Decision Tree
-
-- Accuracy: 64.50%
-- Precision: 75.94%
-- Recall: 72.14%
-- F1-Score: 73.99%
-- ROC-AUC: 67.60%
-- Cost: 199
-
-### Random Forest
-
-- Accuracy: 78.50%
-- Precision: 79.39%
-- Recall: 93.57%
-- F1-Score: 85.90%
-- ROC-AUC: 80.27%
-- Cost: 179
 
 ## Final Model Selection
 
@@ -132,6 +106,15 @@ git clone https://github.com/misalpranav22-netizen/CodeAlpha_Credit_Scoring_Mode
 cd CodeAlpha_Credit_Scoring_Model
 ```
 
+## Installation and Usage
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/misalpranav22-netizen/CodeAlpha_Credit_Scoring_Model.git
+cd CodeAlpha_Credit_Scoring_Model
+```
+
 ### 2. Install dependencies
 
 ```bash
@@ -149,6 +132,7 @@ python train_model.py
 Open the Jupyter Notebook to review data preprocessing, model comparison, performance evaluation and sample predictions.
 
 The trained model is saved as `credit_scoring_model.pkl`.
+
 
 
 ## Internship
