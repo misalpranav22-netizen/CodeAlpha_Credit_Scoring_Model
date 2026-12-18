@@ -47,7 +47,17 @@ The dataset contains financial and demographic attributes such as credit history
 10. Select Logistic Regression as the final model
 11. Save the trained model using Joblib
 
-## Model Results
+
+## Model Performance Comparison
+
+| Metric | Logistic Regression | Decision Tree | Random Forest |
+|---|---:|---:|---:|
+| Accuracy | 78.50% | 64.50% | 78.50% |
+| Precision | 82.12% | 75.94% | 79.39% |
+| Recall | 88.57% | 72.14% | 93.57% |
+| F1-Score | 85.22% | 73.99% | 85.90% |
+| ROC-AUC | 0.8079 | 0.6760 | 0.8027 |
+| Misclassification Cost | 151 | 199 | 179 |
 
 ### Logistic Regression
 
@@ -76,20 +86,18 @@ The dataset contains financial and demographic attributes such as credit history
 - ROC-AUC: 80.27%
 - Cost: 179
 
-## Final Model
+## Final Model Selection
 
-Logistic Regression was selected as the final model for this project.
+Logistic Regression was selected as the final model based on:
 
-It achieved:
+- Accuracy of 78.50%
+- Highest ROC-AUC of 0.8079
+- Lowest misclassification cost of 151
+- Model interpretability
 
-- Accuracy: 78.50%
-- Precision: 82.12%
-- Recall: 88.57%
-- F1-Score: 85.22%
-- ROC-AUC: 80.79%
-- Cost: 151
+Although Random Forest achieved the same accuracy and a higher F1-Score, Logistic Regression provided a lower misclassification cost, making it preferable under the dataset's cost-sensitive evaluation criteria.
 
-The UCI dataset provides a cost matrix in which predicting a bad-credit customer as good has a higher cost than predicting a good-credit customer as bad. Cost-sensitive evaluation was therefore included when comparing the models.
+This project is intended for educational purposes and is not designed for real-world lending decisions.
 
 ## Sample Prediction
 
@@ -104,30 +112,44 @@ The prediction was generated using the trained Logistic Regression pipeline.
 
 ## Project Structure
 
-Credit-Scoring-Model/
-- CodeAlpha_Credit_Scoring_Model.ipynb
-- dataset.csv
-- credit_scoring_model.pkl
-- train_model.py
-- requirements.txt
-- README.md
+```
+CodeAlpha_Credit_Scoring_Model/
+├── CodeAlpha_Credit_Scoring_Model.ipynb
+├── dataset.csv
+├── credit_scoring_model.pkl
+├── train_model.py
+├── requirements.txt
+└── README.md
+```
 
-## How to Run
 
-### 1. Install dependencies
+## Installation and Usage
 
-Run:
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/misalpranav22-netizen/CodeAlpha_Credit_Scoring_Model.git
+cd CodeAlpha_Credit_Scoring_Model
+```
+
+### 2. Install dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-### 2. Train the model
+### 3. Train the model
 
-Run:
+```bash
 python train_model.py
+```
 
-### 3. Use the saved model
+### 4. Explore the model
 
-The trained model is saved as:
-credit_scoring_model.pkl
+Open the Jupyter Notebook to review data preprocessing, model comparison, performance evaluation and sample predictions.
+
+The trained model is saved as `credit_scoring_model.pkl`.
+
 
 ## Internship
 
